@@ -3,8 +3,6 @@ name: InkOS VN - Sync, Translate and Release
 on:
   push:
     branches: [inkos-vn]
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
     inputs:
       release_version:
